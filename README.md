@@ -31,11 +31,18 @@ effects and does not change terminal state.
 - [`terminal_style`](https://github.com/titanomachy/terminal-style) 0.1.1 or newer
 - No runtime dependencies beyond `terminal_style`
 
+## TerminalDeck
+
+TerminalGraph is the output component library for visual data in [TerminalDeck](https://github.com/titanomachy/terminal-deck):
+
+![TerminalDeck ecosystem: Foundations, Output components, and Interaction.](docs/diagrams/terminal-deck.svg)
+
 ## Contents
 
 - [TerminalGraph](#terminalgraph)
   - [Platform support](#platform-support)
   - [Requirements](#requirements)
+  - [TerminalDeck](#terminaldeck)
   - [Contents](#contents)
   - [Installation](#installation)
   - [Quick start](#quick-start)
